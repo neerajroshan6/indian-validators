@@ -84,5 +84,14 @@
     "verhoeff",
     "zod",
     "yup"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neerajroshan6/indian-validators.git"
+  },
+  "homepage": "https://github.com/neerajroshan6/indian-validators#readme",
+  "bugs": {
+    "url": "https://github.com/neerajroshan6/indian-validators/issues"
+  },
+  "author": "neerajroshan6"
 }
