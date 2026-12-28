@@ -1,6 +1,6 @@
 # indian-validators
 
-[![npm](https://img.shields.io/npm/v/@neerajroshan6/indian-validators)](https://www.npmjs.com/package/@neerajroshan6/indian-validators) [![license](https://img.shields.io/npm/l/@neerajroshan6/indian-validators)](https://github.com/neerajroshan6/indian-validators/blob/main/LICENSE) [![node](https://img.shields.io/node/v/@neerajroshan6/indian-validators)](https://www.npmjs.com/package/@neerajroshan6/indian-validators) [![GitHub](https://img.shields.io/badge/GitHub-neerajroshan6%2Findian--validators-181717?logo=github)](https://github.com/neerajroshan6/indian-validators)
+[![CI](https://github.com/neerajroshan6/indian-validators/actions/workflows/ci.yml/badge.svg)](https://github.com/neerajroshan6/indian-validators/actions/workflows/ci.yml) [![npm](https://img.shields.io/npm/v/@neerajroshan6/indian-validators)](https://www.npmjs.com/package/@neerajroshan6/indian-validators) [![license](https://img.shields.io/npm/l/@neerajroshan6/indian-validators)](https://github.com/neerajroshan6/indian-validators/blob/main/LICENSE) [![node](https://img.shields.io/node/v/@neerajroshan6/indian-validators)](https://www.npmjs.com/package/@neerajroshan6/indian-validators) [![GitHub](https://img.shields.io/badge/GitHub-neerajroshan6%2Findian--validators-181717?logo=github)](https://github.com/neerajroshan6/indian-validators)
 
 Validators for Indian identifiers in one dependency-free TypeScript package: PAN, Aadhaar (Verhoeff checksum), GSTIN (mod-36 checksum), IFSC, UPI VPA and mobile numbers. Optional Zod and Yup adapters.
 
