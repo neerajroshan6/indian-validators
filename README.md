@@ -71,6 +71,14 @@ Empty values pass, following Yup convention. Chain `.required()` when the field 
 
 The Aadhaar Act 2016 and the DPDP Act 2023 restrict how Aadhaar numbers are stored and displayed. This library does not store or transmit anything. Use `maskAadhaar` for display and keep full numbers out of logs.
 
+## Releasing
+
+Releases run from GitHub Actions with [changesets](https://github.com/changesets/changesets) and npm trusted publishing. Nobody publishes from a laptop, and there is no npm token in the repo.
+
+1. With your change, run `npx changeset`, pick patch, minor or major, describe the change, and commit the generated file.
+2. On push to `main`, the Release workflow opens or updates a "chore: version packages" PR with the version bump and CHANGELOG entry.
+3. Merging that PR publishes to npm with provenance and creates a GitHub release.
+
 ## License
 
 MIT
