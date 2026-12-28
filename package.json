@@ -1,6 +1,6 @@
 {
   "name": "@neerajroshan6/indian-validators",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validators for PAN, Aadhaar, GSTIN, IFSC, UPI VPA and Indian mobile numbers, with Zod and Yup adapters.",
   "license": "MIT",
   "type": "module",
